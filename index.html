@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Equipe Detetive do Bem | Ajuda Anti-Golpe</title>
+  <meta name="description" content="Equipe Detetive do Bem — Sofreu um golpe? Fale conosco no WhatsApp." />
+  <style>
+    :root{
+      --bg:#0f1115;
+      --text:#e9eef7;
+      --muted:#aab4c6;
+      --danger:#ff4d4d;
+      --wa:#25D366;
+      --stroke:rgba(255,255,255,.10);
+      --r:18px
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      background:
+        radial-gradient(900px 600px at 20% 10%, rgba(255,77,77,.18), transparent 60%),
+        radial-gradient(900px 600px at 80% 20%, rgba(37,211,102,.12), transparent 60%),
+        var(--bg);
+      color:var(--text);
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:22px
+    }
+    .wrap{width:min(520px,100%)}
+    .card{
+      background:rgba(255,255,255,.03);
+      border:1px solid var(--stroke);
+      border-radius:var(--r);
+      padding:22px;
+      box-shadow:0 18px 50px rgba(0,0,0,.45)
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      font-weight:900;
+      font-size:18px;
+      margin-bottom:10px
+    }
+    .kicker{
+      display:inline-flex;
+      gap:8px;
+      align-items:center;
+      background:rgba(255,77,77,.10);
+      border:1px solid rgba(255,77,77,.28);
+      color:#ffd1d1;
+      padding:8px 12px;
+      border-radius:999px;
+      font-weight:800;
+      font-size:13px
+    }
+    h1{
+      margin:14px 0 10px;
+      font-size:34px;
+      line-height:1.05;
+      letter-spacing:-.6px
+    }
+    p{
+      margin:0 0 14px;
+      color:var(--muted);
+      font-size:15px
+    }
+    .btn{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      width:100%;
+      padding:14px 16px;
+      border-radius:14px;
+      text-decoration:none;
+      font-weight:900;
+      font-size:16px;
+      background:var(--wa);
+      color:#06210f;
+      border:1px solid rgba(0,0,0,.15)
+    }
+    .list{
+      margin-top:14px;
+      display:grid;
+      gap:10px
+    }
+    .item{
+      border:1px solid var(--stroke);
+      border-radius:14px;
+      padding:12px 14px;
+      background:rgba(255,255,255,.02)
+    }
+    .item b{
+      display:block;
+      margin-bottom:4px
+    }
+    .item span{
+      color:var(--muted);
+      font-size:13px
+    }
+    .mini{
+      margin-top:12px;
+      font-size:12px;
+      color:var(--muted);
+      text-align:center
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wrap">
+    <div class="card">
+
+      <div class="brand">🕵️‍♂️ Equipe Detetive do Bem</div>
+
+      <div class="kicker">🚨 Atenção: Golpes e Fraudes</div>
+
+      <h1>Você sofreu um golpe?</h1>
+
+      <p>
+        Clique abaixo e fale com a <b>Equipe Detetive do Bem</b> no WhatsApp.
+        Atendimento rápido e sigiloso.
+      </p>
+
+      <a id="cta" class="btn" target="_blank" rel="noopener">
+        💬 FALAR AGORA NO WHATSAPP
+      </a>
+
+      <div class="list">
+        <div class="item">
+          <b>📄 Organização de provas</b>
+          <span>Prints, conversas, links e comprovantes.</span>
+        </div>
+        <div class="item">
+          <b>🧭 Orientação imediata</b>
+          <span>O que fazer agora e quais cuidados tomar.</span>
+        </div>
+        <div class="item">
+          <b>🛑 Prevenção</b>
+          <span>Evite cair novamente em novos golpes.</span>
+        </div>
+      </div>
+
+      <div class="mini">
+        📲 WhatsApp: +595 995 390319<br>
+        ⚠️ Nunca envie senhas ou códigos
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    const phone = "595995390319";
+    const msg = "Voce Sofreu um Golpe, nos chama aqui";
+    document.getElementById("cta").href =
+      "https://wa.me/" + phone + "?text=" + encodeURIComponent(msg);
+  </script>
+
+</body>
+</html>
